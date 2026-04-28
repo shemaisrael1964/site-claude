@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NovaMind AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">Nova<span>Mind</span></a>
+      <ul class="nav-links">
+        <li><a href="#features">Recursos</a></li>
+        <li><a href="#how">Como funciona</a></li>
+        <li><a href="#pricing">Preços</a></li>
+        <li><a href="#testimonials">Depoimentos</a></li>
+      </ul>
+      <a href="#pricing" class="btn-nav">Começar grátis</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="particles-canvas"></canvas>
+    <div class="hero-content">
+      <div class="badge">✦ Inteligência artificial de nova geração</div>
+      <h1 class="hero-title">
+        <span id="typewriter"></span><span class="cursor-type">|</span>
+      </h1>
+      <p class="hero-sub">Automatize tarefas, amplifique ideias e conquiste resultados que antes pareciam impossíveis. Tudo com a potência da IA.</p>
+      <div class="hero-cta">
+        <a href="#pricing" class="btn-primary">Experimente grátis</a>
+        <a href="#how" class="btn-ghost">Ver como funciona →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="count" data-target="12000">0</span>+ usuários</div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="count" data-target="98">0</span>% de satisfação</div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="count" data-target="4">0</span>x mais produtivo</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="card-float card1 reveal">
+        <div class="card-icon">⚡</div>
+        <p>Análise em tempo real</p>
+      </div>
+      <div class="card-float card2 reveal">
+        <div class="card-icon">🧠</div>
+        <p>IA adaptativa</p>
+      </div>
+      <div class="card-float card3 reveal">
+        <div class="card-icon">🔒</div>
+        <p>100% seguro</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="section-inner">
+      <div class="section-label reveal">Recursos</div>
+      <h2 class="section-title reveal">Tudo que você precisa,<br/><em>em um só lugar</em></h2>
+      <div class="features-grid">
+        <div class="feature-card reveal tilt-card">
+          <div class="feat-icon">🚀</div>
+          <h3>Automação inteligente</h3>
+          <p>Elimine tarefas repetitivas com fluxos de trabalho guiados por IA. Ganhe horas do seu dia automaticamente.</p>
+        </div>
+        <div class="feature-card reveal tilt-card featured">
+          <div class="feat-icon">💡</div>
+          <h3>Geração de conteúdo</h3>
+          <p>Crie textos, relatórios e apresentações de alta qualidade em segundos. Sua criatividade amplificada pela IA.</p>
+        </div>
+        <div class="feature-card reveal tilt-card">
+          <div class="feat-icon">📊</div>
+          <h3>Análise de dados</h3>
+          <p>Transforme dados brutos em insights poderosos com visualizações interativas e resumos inteligentes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="section-inner">
+      <div class="section-label reveal">Como funciona</div>
+      <h2 class="section-title reveal">Simples assim,<br/><em>poderoso assim</em></h2>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Conecte sua conta</h3>
+            <p>Integre com suas ferramentas favoritas em menos de 2 minutos. Sem configurações complexas.</p>
+          </div>
+        </div>
+        <div class="step-line reveal"></div>
+        <div class="step reveal">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Defina seus objetivos</h3>
+            <p>Diga à IA o que você precisa. Ela aprende com seu estilo e preferências automaticamente.</p>
+          </div>
+        </div>
+        <div class="step-line reveal"></div>
+        <div class="step reveal">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Veja a mágica acontecer</h3>
+            <p>Resultados entregues em segundos. Refine, exporte e compartilhe com um clique.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-inner">
+      <div class="section-label reveal">Depoimentos</div>
+      <h2 class="section-title reveal">O que dizem<br/><em>nossos usuários</em></h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal tilt-card">
+          <p class="quote">"NovaMind transformou completamente como eu gerencio meu negócio. Economizo 3 horas por dia facilmente."</p>
+          <div class="author">
+            <div class="avatar">AM</div>
+            <div>
+              <strong>Ana Martins</strong>
+              <span>CEO, Startup Digital</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal tilt-card">
+          <p class="quote">"A melhor ferramenta de IA que já usei. A interface é linda e os resultados são impressionantes."</p>
+          <div class="author">
+            <div class="avatar">RC</div>
+            <div>
+              <strong>Rafael Costa</strong>
+              <span>Designer, Freelancer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal tilt-card">
+          <p class="quote">"Minha equipe aumentou a produtividade em 4x em apenas um mês. Resultado incrível!"</p>
+          <div class="author">
+            <div class="avatar">JS</div>
+            <div>
+              <strong>Juliana Santos</strong>
+              <span>CTO, Tech Corp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="section-inner">
+      <div class="section-label reveal">Preços</div>
+      <h2 class="section-title reveal">Planos para<br/><em>todo tipo de sonho</em></h2>
+      <div class="pricing-grid">
+        <div class="pricing-card reveal tilt-card">
+          <div class="plan-name">Free</div>
+          <div class="plan-price">R$ 0<span>/mês</span></div>
+          <ul class="plan-features">
+            <li>✓ 50 requisições/dia</li>
+            <li>✓ 3 projetos</li>
+            <li>✓ Suporte por e-mail</li>
+            <li class="off">✗ Análise avançada</li>
+            <li class="off">✗ API access</li>
+          </ul>
+          <a href="#" class="btn-ghost full">Começar grátis</a>
+        </div>
+        <div class="pricing-card featured reveal tilt-card">
+          <div class="plan-badge">Mais popular</div>
+          <div class="plan-name">Pro</div>
+          <div class="plan-price">R$ 89<span>/mês</span></div>
+          <ul class="plan-features">
+            <li>✓ Requisições ilimitadas</li>
+            <li>✓ Projetos ilimitados</li>
+            <li>✓ Suporte prioritário</li>
+            <li>✓ Análise avançada</li>
+            <li class="off">✗ API access</li>
+          </ul>
+          <a href="#" class="btn-primary full">Assinar Pro</a>
+        </div>
+        <div class="pricing-card reveal tilt-card">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-price">Custom<span>/mês</span></div>
+          <ul class="plan-features">
+            <li>✓ Tudo do Pro</li>
+            <li>✓ API access completa</li>
+            <li>✓ SLA garantido</li>
+            <li>✓ Onboarding dedicado</li>
+            <li>✓ Contrato personalizado</li>
+          </ul>
+          <a href="#" class="btn-ghost full">Falar com vendas</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a href="#" class="logo">Nova<span>Mind</span></a>
+        <p>Potencialize sua produtividade com IA de última geração.</p>
+        <div class="socials">
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div>
+          <strong>Produto</strong>
+          <a href="#">Recursos</a>
+          <a href="#">Preços</a>
+          <a href="#">Changelog</a>
+        </div>
+        <div>
+          <strong>Empresa</strong>
+          <a href="#">Sobre nós</a>
+          <a href="#">Blog</a>
+          <a href="#">Carreiras</a>
+        </div>
+        <div>
+          <strong>Suporte</strong>
+          <a href="#">Documentação</a>
+          <a href="#">Status</a>
+          <a href="#">Contato</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 NovaMind AI. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
